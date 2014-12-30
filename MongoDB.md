@@ -3,7 +3,7 @@ At first sight there are two OSS projects I found.
 There's [CommerceHub OSS's version](https://github.com/commercehub-oss/dropwizard-mongo) and there's [eeb's version](https://github.com/eeb/dropwizard-mongo).
 
 ## CommerceHub OSS's
-CommerceHub seems to have better support, nicer/cleaner documentation and seems to be more active (3 people supporting CommerceHub, main contributor to dropwizard-mongo `mhorne` is generally more active on github than `eeb`.)
+CommerceHub seems to have better support, nicer/cleaner documentation and seems to be more active (3 people supporting CommerceHub, main contributor to dropwizard-mongo [mhurne](https://github.com/mhurne) is generally more active on github than `eeb`.)
 
 They also have a proper release plan which delivers an pluggable gradle dependency.
 
