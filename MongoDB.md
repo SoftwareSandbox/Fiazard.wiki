@@ -15,3 +15,6 @@ Eeb's repository has more stars, and a way to configure multiple connections (so
 This one also comes with HealthChecks.
 
 This repo is not very much supported and according to the contributor himself, is very new, but then hasn't committed anything in 6 months.
+
+## Conclusion
+First choice is CommerceHub OSS's, eventhough submitting improvements feels kinda shitty, because I'd somehow rather support Eeb since he is on his own (and has more stars). But in the end I'd rather support something that is more alive than the other, so CommerceHub it is.
