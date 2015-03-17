@@ -24,3 +24,12 @@ ERROR [2015-03-17 23:24:06,360] com.hubspot.dropwizard.guice.GuiceBundle: Except
 ```
 Is because the module is trying to get initialized in DropWizards bootstrap phase (`App.init()`), where any module doesn't have access to a Configuration yet.
 The fix is to remove the `@Singleton` and use old-skool lazy loading with a null check.
+
+##The sadness that is adding HealthChecks
+Adding Resources works by passing `YourResource.class` as an argument to `jersey().register();`. This means that jersey figures out how to create (and inject necessary dependencies) on the resource to register.
+Too bad this doesn't work the same way for HealthChecks:
+```java
+environment.healthChecks().register("MongoDBHealthCheck", guiceBundle.getInjector().getInstance(MongoDBHealthCheck.class));
+```
+Means you have to manually construct a new HealthCheck through guice (to have its dependencies injected) and get an instance that you can actually pass along to `healthChecks().register()`.
+Sad indeed.
