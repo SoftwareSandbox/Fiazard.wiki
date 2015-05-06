@@ -1,5 +1,5 @@
 # Datamodeling
-An entire page devoted to stuff we encountered related to [Datamodeling in MongoDB](MongoDB_DataModeling).
+An entire page devoted to stuff we encountered related to [Datamodeling in MongoDB](MongoDB-DataModeling).
 # Choosing a dropwizard module
 At first sight there are two OSS projects I found.
 There's [CommerceHub OSS's version](https://github.com/commercehub-oss/dropwizard-mongo) and there's [eeb's version](https://github.com/eeb/dropwizard-mongo).
