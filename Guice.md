@@ -1,0 +1,1 @@
+Try out [Dropwizardry-guice](https://github.com/jclawson/dropwizardry/tree/master/dropwizardry-guice).
