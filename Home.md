@@ -6,4 +6,5 @@
 * [MongoDB related](MongoDB)
 * [Heroku related](Heroku)
 * [[Integration testing resources|Integration testing resources]]
+* [Bower related](Bower)
 * ...
