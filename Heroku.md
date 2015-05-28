@@ -60,6 +60,7 @@ Config vars can be managed on the [settings](https://dashboard.heroku.com/apps/f
 ## Running application
 
 The app runs as [https://fiazard.herokuapp.com/](https://fiazard.herokuapp.com/).
+We added some toppings in the MongoLab DB. You can query them via [http://fiazard.herokuapp.com/v1/toppings](http://fiazard.herokuapp.com/v1/toppings).
 For the moment, it has to be manually deployed. It would be nice if we could let travis deploy it on a green build...
 Also, for now, the app is located under the Heroku account of TimDM. We should get an Heoku account for Fiangulartje...
 
