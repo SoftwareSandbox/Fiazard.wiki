@@ -40,8 +40,7 @@ However, some changes were needed to the default Procfile. Therefore, we created
 
 `web: java -jar build/libs/Fiazard-0.0.1-SNAPSHOT.jar server src/main/resources/dev.yml`
 
-* Locally, we want to use our dev.yml file
-* We don't need to override the port
+* We don't want to override the port (default port for foreman is 5000, yuk!)
 * Foreman (on windows) doesn't know $JAVA_OPTS (it should work with %JAVA_OPTS% but we couldn't get it to work) 
 
 ## Assigning a Dyno
@@ -50,7 +49,7 @@ At this point, the deployment looked succesful, but when we browsed to the appli
 
 ## MongoLab
 
-Heroku doesn't provide a Mongo service out of the box. There are addons available, but they are not free or require a credit card. We didn't use an addon but directly created a [Mongolab](https://mongolab.com/home) account and set up a fiazard database. The connection url for this database is configured in the heroku.yml file. At this point, the Fiazard app is not yet connected to MongoDB, so we haven't tested that MongoDB integration works on Heroku.
+Heroku doesn't provide a Mongo service out of the box. There are addons available, but they are not free or require a credit card. We didn't use an addon but directly created a [Mongolab](https://mongolab.com/home) account and set up a fiazard database. The connection url for this database is configured in the heroku.yml file.
 
 ## Config vars
 
