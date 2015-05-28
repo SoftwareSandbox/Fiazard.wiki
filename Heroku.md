@@ -58,6 +58,12 @@ Somewhere along the run, I read that we had to provide the mongo uri as an Herok
 This can be a way to remove the mongo uri from the heroku.yml file, since the yml file is public source code and the mongo uri contains the username and password.
 Config vars can be managed on the [settings](https://dashboard.heroku.com/apps/fiazard/settings) page.
 
+## Running application
+
+The app runs as [https://fiazard.herokuapp.com/](https://fiazard.herokuapp.com/).
+For the moment, it has to be manually deployed. It would be nice if we could let travis deploy it on a green build...
+Also, for now, the app is located under the Heroku account of TimDM. We should get an Heoku account for Fiangulartje...
+
 ## Sources
 * [https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
 * [http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle](http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle)
