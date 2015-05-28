@@ -22,7 +22,33 @@ The problem was that the integration tests were failing. The MongoDBRule that we
 
 ## Procfile
 
-## MongoDB
+At this point, when we push to Heroku, our app will get assembled. But you stil have to tell Heroku what to do with the app. You do this by providing a Procfile, which looks like this for our Fiazard app:
+
+`web: java $JAVA_OPTS -Ddw.server.applicationConnectors[0].port=$PORT -jar build/libs/Fiazard-0.0.1-SNAPSHOT.jar server src/main/resources/heroku.yml`
+
+There is a lot going on in this single line:
+* It tells Heroku to start our assembled jar as a java process
+* We provide 2 command line arguments, just like we do when we start our app in Eclipse.
+* Notice that we created a dedicated heroku.yml file, where we can configure some heroku-specific settings.
+* We also override the port property in the yml file with the $port variable provided by Heroku.
+* We pass in $java_opts provided by Heroku
+
+## Foreman
+
+You can run your app locally using a procfile, by running the Foreman tool, which is installed together with the Heroku toolbelt.
+However, some changes were needed to the default Procfile. Therefore, we created a file called "Procfile.local".
+
+`web: java -jar build/libs/Fiazard-0.0.1-SNAPSHOT.jar server src/main/resources/dev.yml`
+
+* Locally, we want to use our dev.yml file
+* We don't need to override the port
+* Foreman (on windows) doesn't know $JAVA_OPTS (it should work with %JAVA_OPTS% but we couldn't get it to work) 
+
+## Assigning a Dyno
+
+## MongoLab
+
+## Config vars
 
 ## Sources
 [https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
