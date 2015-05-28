@@ -59,10 +59,10 @@ This can be a way to remove the mongo uri from the heroku.yml file, since the ym
 Config vars can be managed on the [settings](https://dashboard.heroku.com/apps/fiazard/settings) page.
 
 ## Sources
-[https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
-[http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle](http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle)
-[http://ratpack.io/manual/current/heroku.html](http://ratpack.io/manual/current/heroku.html)
-[http://stackoverflow.com/questions/26389679/running-spring-app-built-with-gradle-on-heroku](http://stackoverflow.com/questions/26389679/running-spring-app-built-with-gradle-on-heroku)
-[https://dropwizard.github.io/dropwizard/manual/core.html](https://dropwizard.github.io/dropwizard/manual/core.html)
-[http://gary-rowe.com/agilestack/2012/10/09/how-to-deploy-a-dropwizard-project-to-heroku/](http://gary-rowe.com/agilestack/2012/10/09/how-to-deploy-a-dropwizard-project-to-heroku/)
-[http://stackoverflow.com/questions/25307586/running-dropwizard-app-on-heroku-r10-failed-to-bind-to-port](http://stackoverflow.com/questions/25307586/running-dropwizard-app-on-heroku-r10-failed-to-bind-to-port)
+* [https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
+* [http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle](http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle)
+* [http://ratpack.io/manual/current/heroku.html](http://ratpack.io/manual/current/heroku.html)
+* [http://stackoverflow.com/questions/26389679/running-spring-app-built-with-gradle-on-heroku](http://stackoverflow.com/questions/26389679/running-spring-app-built-with-gradle-on-heroku)
+* [https://dropwizard.github.io/dropwizard/manual/core.html](https://dropwizard.github.io/dropwizard/manual/core.html)
+* [http://gary-rowe.com/agilestack/2012/10/09/how-to-deploy-a-dropwizard-project-to-heroku/](http://gary-rowe.com/agilestack/2012/10/09/how-to-deploy-a-dropwizard-project-to-heroku/)
+* [http://stackoverflow.com/questions/25307586/running-dropwizard-app-on-heroku-r10-failed-to-bind-to-port](http://stackoverflow.com/questions/25307586/running-dropwizard-app-on-heroku-r10-failed-to-bind-to-port)
