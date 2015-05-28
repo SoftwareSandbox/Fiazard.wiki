@@ -14,7 +14,7 @@ Out of the box, Heroku provides a [buildpack](https://devcenter.heroku.com/artic
 
 The problem was that the integration tests were failing. The MongoDBRule that we use in our tests, is hardcoded to use a local MongoDB. Heroku doesn't provide a Mongo service like out Travis CI does. So, we changed our stage task so that it only assembles the app, without testing it.
 
-![](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)
+[![](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)](https://docs.gradle.org/current/userguide/img/javaPluginTasks.png)
 
 `task stage {
   dependsOn assemble
