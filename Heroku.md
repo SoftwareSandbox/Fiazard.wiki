@@ -20,4 +20,12 @@ The problem was that the integration tests were failing. The MongoDBRule that we
   dependsOn assemble
 }`
 
+## Procfile
 
+## MongoDB
+
+## Sources
+[https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
+[http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle](http://www.wiredforcode.com/blog/2014/02/11/deploy-to-heroku-with-gradle)
+[http://ratpack.io/manual/current/heroku.html](http://ratpack.io/manual/current/heroku.html)
+[http://stackoverflow.com/questions/26389679/running-spring-app-built-with-gradle-on-heroku](http://stackoverflow.com/questions/26389679/running-spring-app-built-with-gradle-on-heroku)
