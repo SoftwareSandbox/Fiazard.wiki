@@ -46,9 +46,17 @@ However, some changes were needed to the default Procfile. Therefore, we created
 
 ## Assigning a Dyno
 
+At this point, the deployment looked succesful, but when we browsed to the application, it seemed like nothing was deployed. We could find any hints in the log files about something being wrong. It turned out we still had to assign a dyno on the [resources](https://dashboard.heroku.com/apps/fiazard/resources) page of our Heroku app. Click the edit button and move the slider from 0 to 1.
+
 ## MongoLab
 
+Heroku doesn't provide a Mongo service out of the box. There are addons available, but they are not free or require a credit card. We didn't use an addon but directly created a [Mongolab](https://mongolab.com/home) account and set up a fiazard database. The connection url for this database is configured in the heroku.yml file. At this point, the Fiazard app is not yet connected to MongoDB, so we haven't tested that MongoDB integration works on Heroku.
+
 ## Config vars
+
+Somewhere along the run, I read that we had to provide the mongo uri as an Heroku config var.
+This can be a way to remove the mongo uri from the heroku.yml file, since the yml file is public source code and the mongo uri contains the username and password.
+Config vars can be managed on the [settings](https://dashboard.heroku.com/apps/fiazard/settings) page.
 
 ## Sources
 [https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
