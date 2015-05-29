@@ -22,7 +22,7 @@ The problem was that the integration tests were failing. The MongoDBRule that we
 
 ## Procfile
 
-At this point, when we push to Heroku, our app will get assembled. But you stil have to tell Heroku what to do with the app. You do this by providing a Procfile, which looks like this for our Fiazard app:
+At this point, when we push to Heroku, our app will get assembled. But you still have to tell Heroku what to do with the app. You do this by providing a Procfile, which looks like this for our Fiazard app:
 
 `web: java $JAVA_OPTS -Ddw.server.applicationConnectors[0].port=$PORT -jar build/libs/Fiazard-0.0.1-SNAPSHOT.jar server src/main/resources/heroku.yml`
 
@@ -45,7 +45,7 @@ However, some changes were needed to the default Procfile. Therefore, we created
 
 ## Assigning a Dyno
 
-At this point, the deployment looked succesful, but when we browsed to the application, it seemed like nothing was deployed. We could find any hints in the log files about something being wrong. It turned out we still had to assign a dyno on the [resources](https://dashboard.heroku.com/apps/fiazard/resources) page of our Heroku app. Click the edit button and move the slider from 0 to 1.
+At this point, the deployment looked succesful, but when we browsed to the application, it seemed like nothing was deployed. We could not find any hints in the log files about something being wrong. It turned out we still had to assign a dyno on the [resources](https://dashboard.heroku.com/apps/fiazard/resources) page of our Heroku app. Click the edit button and move the slider from 0 to 1.
 
 ## MongoLab
 
@@ -62,7 +62,7 @@ Config vars can be managed on the [settings](https://dashboard.heroku.com/apps/f
 The app runs as [https://fiazard.herokuapp.com/](https://fiazard.herokuapp.com/).
 We added some toppings in the MongoLab DB. You can query them via [http://fiazard.herokuapp.com/v1/toppings](http://fiazard.herokuapp.com/v1/toppings).
 For the moment, it has to be manually deployed. It would be nice if we could let travis deploy it on a green build...
-Also, for now, the app is located under the Heroku account of TimDM. We should get an Heoku account for Fiangulartje...
+Also, for now, the app is located under the Heroku account of TimDM. We should get an Heroku account for Fiangulartje...
 
 ## Sources
 * [https://github.com/marcoVermeulen/gradle-heroku](https://github.com/marcoVermeulen/gradle-heroku)
