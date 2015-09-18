@@ -1,3 +1,12 @@
+## Base box "latest" version caveat
+We were not defining a specific version of our `config.vm.box` which led new contributors to download a newer base box. Older contributors already had their environment set up and were using a "cached" version of the basebox. This, in turn, caused the provisioning in `vagrant up` to fail because the manifests in our code repository were not matching the puppet version that came with the base box.
+
+More specifically, our puppet manifests were written to Puppet 3.x.x, and with the newer basebox (1.0.2 of puppet/ubuntu14.0.4) came puppet 4.x.x which broke our provisioning of course.
+
+We fixed it by defining our `config.vm.box_version` to 1.0.1, the last basebox version that came pre-installed with Puppet 3.x.x.
+
+The thing we learned is that there are actually two versioning systems diverging from each other. There's our puppet manifests in our code repository which are versioned, and there's vagrants base box which is versioned as well.
+
 ## puppet-mongo caveat
 After using the [puppet mongo manifests](https://github.com/puppetlabs/puppetlabs-mongodb) I couldn't connect with Robomongo to my mongodb instance that was running in the Vagrant VM. This is because in the `/etc/mongod.conf` file, the `bind_ip` parameter should be either commented out, or set to `0.0.0.0` to listen to all nic's.
 
